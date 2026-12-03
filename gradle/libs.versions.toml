@@ -27,7 +27,7 @@ androidx-core = "1.19.1"
 androidx-constraint = "2.2.2"
 androidx-fragment = "1.9.1"
 
-dagger = "2.60.1"
+dagger = "2.61"
 
 test-androidxCore = "1.7.0"
 test-androidxRunner = "1.7.0"
