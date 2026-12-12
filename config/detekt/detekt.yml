@@ -2,11 +2,6 @@ config:
   # If a property in the configuration is deprecated, that'll fail Detekt execution.
   warningsAsErrors: true
 
-processors:
-  # Blanket disable processors as they are not used.
-  # Stats would show up in HTML report, but since that's not mergeable it has little value per module.
-  active: false
-
 comments:
 
   DocumentationOverPrivateFunction:
@@ -98,10 +93,6 @@ naming:
 
 performance:
 
-  ForEachOnRange:
-    # Enforce for production and test code. This negates the excludes in default config.
-    excludes: [ ]
-
   SpreadOperator:
     # Enforce for production and test code. This negates the excludes in default config.
     excludes: [ ]
@@ -120,6 +111,13 @@ potential-bugs:
       - 'javax.inject.Inject'
 
   UnsafeCallOnNullableType:
+    # Enforce for production and test code. This negates the excludes in default config.
+    excludes: [ ]
+
+
+standard-library:
+
+  ForEachOnRange:
     # Enforce for production and test code. This negates the excludes in default config.
     excludes: [ ]
 

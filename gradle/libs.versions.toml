@@ -17,7 +17,7 @@ lint = "32.4.1"
 kotlin = "2.5.0"
 kotlin-ksp = "2.3.15"
 
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 androidx-activity = "1.13.0"
 androidx-annotations = "1.11.0"
