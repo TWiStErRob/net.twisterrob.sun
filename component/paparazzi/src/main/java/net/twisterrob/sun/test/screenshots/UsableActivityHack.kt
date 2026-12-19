@@ -1,3 +1,4 @@
+@file:Suppress("detekt.OneTopLevelClassOrObjectPerFile") // Implementation details.
 package net.twisterrob.sun.test.screenshots
 
 import android.annotation.SuppressLint
