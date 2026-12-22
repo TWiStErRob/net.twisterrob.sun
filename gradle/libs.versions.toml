@@ -4,7 +4,7 @@ java-runtime = "25"
 java-daemon = "21"
 
 compileSdkVersion = "37"
-minSdkVersion = "23"
+minSdkVersion = "24"
 targetSdkVersion = "35"
 
 # Compatibility: https://developer.android.com/studio/releases/gradle-plugin#updating-gradle
