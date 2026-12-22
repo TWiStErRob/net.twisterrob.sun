@@ -1,7 +1,5 @@
 # Sun Position Widget
 
-Requires Android 7.0 (API level 24) or later.
-
 ## Links
 
  * Project Description: https://www.twisterrob.net/project/sun-widget/ [sources](https://github.com/TWiStErRob/twisterrob.github.io/blob/master/_projects/sun-widget.md)
